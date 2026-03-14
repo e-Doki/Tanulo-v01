@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block title %}TODO Lista - Tanulo-v01{% endblock %}
+
+{% block content %}
+<div class="header">
+    <h1>📝 TODO Lista</h1>
+    <p class="subtitle">Tanulo-v01 Projekt - Cloud Alkalmazás</p>
+</div>
+
+<div class="todo-container">
+    <!-- Új TODO hozzáadása -->
+    <div class="add-todo">
+        <input 
+            type="text" 
+            id="newTodoInput" 
+            placeholder="Új feladat hozzáadása..."
+            onkeypress="if(event.key === 'Enter') addTodo()"
+        >
+        <button onclick="addTodo()" class="btn-add">Hozzáad</button>
+    </div>
+
+    <!-- TODO lista -->
+    <div id="todoList" class="todo-list">
+        <div class="loading">Betöltés...</div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>🚀 Készült Python Flask + Firebase + Google Cloud segítségével</p>
+</div>
+{% endblock %}
